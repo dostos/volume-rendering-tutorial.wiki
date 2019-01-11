@@ -2,7 +2,7 @@
 ### 1. Define a camera, rendering target (volume) and the image plane in a coordinates system
 ![CoordinateSystem](https://docs.godotengine.org/ko/latest/_images/raycast_projection.png)
 ### 2. Define a ray per pixel in the image plane
-![RayCast](https://andaharoo.files.wordpress.com/2017/04/image5.jpg?w=487&h=250)
+![RayCast](https://static.packt-cdn.com/products/9781849695046/graphics/5046_07_03.jpg)
 ### 3. For each ray
 ![raycast](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Volume_ray_casting.svg/1920px-Volume_ray_casting.svg.png)
 * Sample voxels along the ray
