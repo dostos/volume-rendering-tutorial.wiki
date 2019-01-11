@@ -1,2 +1,1 @@
-Welcome to the VR_Framework wiki!
-http://cglab.snu.ac.kr/
+Follow steps in this wiki to build your own **Volume Renderer**
