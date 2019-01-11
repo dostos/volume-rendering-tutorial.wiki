@@ -5,7 +5,7 @@ VS 2015
 1. [**Clone**][ref-clone] the repository to your computer.
 1. Modify the files and [**commit**][ref-commit] changes to complete your solution.
 1. [**Push**][ref-push]/sync the changes up to GitHub.
-1. [Create a **pull request**][pull-request] on the original repository to get help.
+1. [Create a **pull request**][pull-request] on the original repository to ask questions.
 
 <!-- Links -->
 [forking]: https://guides.github.com/activities/forking/
