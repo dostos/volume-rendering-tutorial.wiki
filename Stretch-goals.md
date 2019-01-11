@@ -10,5 +10,6 @@
 * OpenCL / CUDA
 
 ### Octree Optimization
-![octree](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/50a62c33b38716ad927ed88a88136772764c679b/4-Figure4-1.png)
+![octree](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems2/elementLinks/37_octree_03.jpg)
+![emptySpace](https://ars.els-cdn.com/content/image/1-s2.0-S0097849300000698-gr2.gif)
 * Empty Space Skipping
