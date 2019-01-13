@@ -1,1 +1,2 @@
-Welcome to the VR_Framework wiki!
+Welcome to the volume rendering tutorial.
+
