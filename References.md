@@ -1,0 +1,5 @@
+### 1. [Real-Time Volume Graphics](http://www.real-time-volume-graphics.org/)
+### 2. [GPU Gems](http://developer.download.nvidia.com/books/HTML/gpugems/gpugems_ch39.html)
+### 3. [CS7GV3 VR Tutorial](https://www.scss.tcd.ie/Michael.Manzke/CS7GV3/CS7GV3-2018-08%20Volume%20Rendering.pdf)
+### 4. [Efficient Sparse Voxel Octrees – Analysis, Extensions, and Implementation](https://users.aalto.fi/~laines9/publications/laine2010tr1_paper.pdf)
+### 5. [Direct Volume Rendering Slides - Torsten Möller](https://www.cs.sfu.ca/~torsten/Teaching/Cmpt467/LectureNotes/08_direct_volume_rendering.pdf)
